@@ -1,0 +1,10 @@
+1. What are special path symbols ., .., and ~ used for in Linux?
+The symbol "." represents the current directory you are in.
+The symbol ".." represents the parent directory (one level up).
+The symbol "~" represents the home directory of the current user.
+
+2. Briefly describe the purpose of these directories: bin/, etc/, var/, and media/.
+bin/  → Contains essential binary files and commands such as ls, cp, and mv.
+etc/  → Stores system and application configuration files.
+var/  → Holds variable data like log files, cache files, and temporary data.
+media/ → Used for mounting removable storage devices like USB drives or DVDs.
